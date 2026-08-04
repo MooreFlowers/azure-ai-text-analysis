@@ -18,4 +18,4 @@ message = client.responses.create(
     input="Hello! Please introduce yourself in one sentence."
 )
 
-print(message.output[0])
+print(message.output[1].content[0].text)
